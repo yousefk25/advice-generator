@@ -10,12 +10,15 @@
   <body class="font-display bg-blue-950 font-extrabold">
     <main class="flex h-dvh items-center justify-center">
       <div
-        class="relative grid max-w-85.75 items-center justify-center justify-items-center rounded-[10px] bg-blue-900 px-7.75 pbs-10 pbe-16 shadow-lg shadow-black/25 mx-4"
+        class="shadow-card relative mx-4 grid max-w-85.75 justify-items-center rounded-xl bg-blue-900 px-6 pbs-10 pbe-18 md:max-w-135 md:px-12 md:pbs-12"
       >
-        <h1 class="text-[11px] tracking-[3.85px] text-green-300 uppercase">
+        <h1
+          class="text-xs tracking-[3.85px] text-green-300 uppercase md:text-sm"
+        >
           advice #117
         </h1>
-        <q class="mbs-6 mbe-5.75 text-center text-2xl text-blue-200"
+        <q
+          class="mbs-6 mbe-5.75 text-center text-2xl text-blue-200 md:mbe-10 md:text-3xl"
           >It is easy to sit up and take notice, what’s difficult is getting up
           and taking action.</q
         >
@@ -24,6 +27,14 @@
           width="295"
           height="16"
           alt="pattern divider"
+          class="md:hidden"
+        />
+        <img
+          src="./assets/pattern-divider-desktop.svg"
+          width="444"
+          height="16"
+          alt="pattern divider"
+          class="hidden md:block"
         />
         <button
           type="button"
@@ -32,7 +43,6 @@
           <img
             src="./assets/icon-dice.svg"
             alt="dice"
-            class="h-6"
             width="24"
             height="24"
           />
